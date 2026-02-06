@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Algorithm Visualizer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>Sorting Algorithm Visualizer</h1>
+                <p class="subtitle">Watch sorting algorithms come to life</p>
+            </div>
+        </header>
+
+        <main>
+            <div class="controls">
+                <div class="algorithm-buttons">
+                    <button class="btn btn-algo" data-algo="bubble">Bubble Sort</button>
+                    <button class="btn btn-algo" data-algo="selection">Selection Sort</button>
+                    <button class="btn btn-algo" data-algo="insertion">Insertion Sort</button>
+                    <button class="btn btn-algo" data-algo="merge">Merge Sort</button>
+                    <button class="btn btn-algo" data-algo="quick">Quick Sort</button>
+                    <button class="btn btn-algo" data-algo="heap">Heap Sort</button>
+                </div>
+            </div>
+
+            <div class="visualization-area">
+                <div class="info-panel left-panel">
+                    <h3>Time Complexity</h3>
+                    <div class="complexity-item">
+                        <span class="label">Best:</span>
+                        <span id="timeBest" class="value">-</span>
+                    </div>
+                    <div class="complexity-item">
+                        <span class="label">Average:</span>
+                        <span id="timeAverage" class="value">-</span>
+                    </div>
+                    <div class="complexity-item">
+                        <span class="label">Worst:</span>
+                        <span id="timeWorst" class="value">-</span>
+                    </div>
+                </div>
+
+                <div id="arrayContainer" class="array-container"></div>
+
+                <div class="info-panel right-panel">
+                    <div class="legend">
+                        <h3>Color Legend</h3>
+                        <div class="legend-item">
+                            <span class="color-box" style="background: #3b82f6;"></span>
+                            <span>Unsorted</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="color-box" style="background: #fbbf24;"></span>
+                            <span>Comparing</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="color-box" style="background: #ef4444;"></span>
+                            <span>Swapping</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="color-box" style="background: #10b981;"></span>
+                            <span>Sorted</span>
+                        </div>
+                    </div>
+                 <button id="resetBtn" class="btn btn-reset" disabled>
+                    Reset Array
+                </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Fixed Array Size: <strong>18 elements</strong> | Visualization Speed: <strong>Optimized</strong></p>
+        </footer>
+    </div>
+
+    <script src="scripts/visualizations.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/bubble_sort.js"></script>
+    <script src="scripts/selection_sort.js"></script>
+    <script src="scripts/insertion_sort.js"></script>
+    <script src="scripts/merge_sort.js"></script>
+    <script src="scripts/quick_sort.js"></script>
+    <script src="scripts/heap_sort.js"></script>
+</body>
+</html>
